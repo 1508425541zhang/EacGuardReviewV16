@@ -1,0 +1,5 @@
+正在构建临时游戏副本…
+靶场提交 6 张图，完成 LabV9 推理 0 次，联合判定 0 次。
+三视图高置信且与距离候选一致 0 次，其他结果 0 次，优先核验 0 次。
+PASS V14 game host, 9 offscreen render/fire events, 9 encrypted batches, 6 rolling graphs.
+PASS isolated build, game self-test, loopback health, review assets, read-only auditor and cleanup.

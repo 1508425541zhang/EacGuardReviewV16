@@ -1,0 +1,46 @@
+Stability change @@ -523,0 +510,4 @@ static IO_WORKITEM_ROUTINE EgWorkItemRoutine;
+Stability change @@ -524,0 +515 @@ static DRIVER_DISPATCH EgDispatchCreateClose;
+Stability change @@ -618,0 +610 @@ static VOID EgWorkItemRoutine(PDEVICE_OBJECT DeviceObject, PVOID Context) {
+Stability change @@ -1595,0 +1443 @@ static NTSTATUS EgDispatchDeviceControlInner(PDEVICE_OBJECT DeviceObject, PIRP I
+Stability change @@ -1596,0 +1445,4 @@ static NTSTATUS EgDispatchDeviceControl(PDEVICE_OBJECT DeviceObject, PIRP Irp) {
+Stability change @@ -1606 +1458 @@ static NTSTATUS EgDispatchDeviceControl(PDEVICE_OBJECT DeviceObject, PIRP Irp) {
+Stability change @@ -3574,0 +3427 @@ static VOID EgCheckApcStackSampling(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mo
+Stability change @@ -3587,0 +3441,2 @@ static VOID EgCheckApcStackSampling(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mo
+Stability change @@ -3589 +3444,4 @@ static VOID EgCheckApcStackSampling(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mo
+Stability change @@ -3596,0 +3455,2 @@ static VOID EgCheckApcStackSampling(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mo
+Stability change @@ -3599 +3459,2 @@ static VOID EgCheckApcStackSampling(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mo
+Stability change @@ -3625 +3486,3 @@ static VOID EgCheckApcStackSampling(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mo
+Stability change @@ -3648,0 +3512 @@ static VOID EgCheckApcStackSampling(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mo
+Stability change @@ -4605,2 +4448 @@ static VOID EgScanTargetThreads(EG_REPORT *Report, PEPROCESS Process,
+Stability change @@ -4613,0 +4456,4 @@ static VOID EgScanTargetThreads(EG_REPORT *Report, PEPROCESS Process,
+Stability change @@ -4619 +4465,2 @@ static VOID EgScanTargetThreads(EG_REPORT *Report, PEPROCESS Process,
+Stability change @@ -4656 +4503 @@ static VOID EgCheckProcessDebugInfo(EG_REPORT *Report, HANDLE hProc, PEPROCESS P
+Stability change @@ -5241,0 +5089,2 @@ VOID EgCheckDmaHelperDrivers(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mods, ULO
+Stability change @@ -5271 +5120 @@ VOID EgCheckDriverObjects(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mods, ULONG
+Stability change @@ -5277 +5126,4 @@ VOID EgCheckDriverObjects(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mods, ULONG
+Stability change @@ -5288 +5140,7 @@ VOID EgCheckDriverObjects(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mods, ULONG
+Stability change @@ -5294 +5152,4 @@ VOID EgCheckDriverObjects(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mods, ULONG
+Stability change @@ -5302,0 +5164 @@ VOID EgCheckDriverObjects(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mods, ULONG
+Stability change @@ -5311 +5173 @@ VOID EgCheckDriverObjects(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mods, ULONG
+Stability change @@ -5315 +5177 @@ VOID EgCheckDriverObjects(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mods, ULONG
+Stability change @@ -5317 +5179 @@ VOID EgCheckDriverObjects(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mods, ULONG
+Stability change @@ -6100 +5962 @@ static PEPROCESS EgFindWinlogonProcess(const EG_PROCESS_ENTRY *Procs, ULONG Proc
+Stability change @@ -6103,2 +5965,7 @@ static PEPROCESS EgFindWinlogonProcess(const EG_PROCESS_ENTRY *Procs, ULONG Proc
+Stability change @@ -6117 +5984 @@ static PVOID EgFollowPointerChain(PVOID Start) {
+Stability change @@ -6156,0 +6024,6 @@ static VOID EgCheckWin32kDxgInterface(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *
+Stability change @@ -6175,0 +6049 @@ static VOID EgCheckWin32kDxgInterface(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *
+Stability change @@ -6922,0 +6792 @@ static VOID EgProcessNotify(PEPROCESS Process, HANDLE ProcessId, PPS_CREATE_NOTI
+Stability change @@ -6926 +6796 @@ static VOID EgProcessNotify(PEPROCESS Process, HANDLE ProcessId, PPS_CREATE_NOTI
+Stability change @@ -6939 +6809 @@ static VOID EgProcessNotify(PEPROCESS Process, HANDLE ProcessId, PPS_CREATE_NOTI
+Stability change @@ -7110,0 +6981,9 @@ static VOID EgCompleteThreadDetail(const EG_THREAD_DETAIL *Detail) {
+Stability change @@ -7115 +6994,2 @@ static VOID EgCompleteThreadDetail(const EG_THREAD_DETAIL *Detail) {
+Stability change @@ -7192,4 +7072,2 @@ static VOID EgThreadNotify(HANDLE ProcessId, HANDLE ThreadId, BOOLEAN Create) {
+Stability change @@ -8177,0 +8056,19 @@ cleanup:
+Stability change @@ -8186 +8083 @@ NTSTATUS EgInitSelfIntegrity(PDRIVER_OBJECT DriverObject) {
+Stability change @@ -8188,4 +8085 @@ NTSTATUS EgInitSelfIntegrity(PDRIVER_OBJECT DriverObject) {
+Stability change @@ -8201,4 +8095,6 @@ NTSTATUS EgInitSelfIntegrity(PDRIVER_OBJECT DriverObject) {
+Stability change @@ -8516,2 +8412,2 @@ VOID EgCheckUnbackedKernelThreads(EG_REPORT *Report, EG_KERNEL_MODULE_INFO *Mods
+Stability change @@ -9252,278 +9148,7 @@ VOID EgCheckDmaPlatform(EG_REPORT *Report) {
+Stability change @@ -9970,0 +9596 @@ NTSTATUS EgInitMinifilter(PDRIVER_OBJECT DriverObject) {
+Stability change @@ -9993 +9619,6 @@ NTSTATUS EgInitMinifilter(PDRIVER_OBJECT DriverObject) {
+Stability change @@ -9995,0 +9627 @@ NTSTATUS EgInitMinifilter(PDRIVER_OBJECT DriverObject) {

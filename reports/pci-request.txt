@@ -1,0 +1,17 @@
+V16 PCI request simulation, UTC 2026-12-19T15:37:18.1199719Z
+Scope: V16 request, full PCI scan and name bounds compiled with in-memory WDK stubs, no live kernel or hardware tests.
+SHA256 EC695E0513534E75D36F689806C032EEFA0836BF50DFDD751E0E04A0482A8DB2  src\pci_request.inl
+SHA256 DB88F369569B6747A8938874CC2DEC97D6C4D65C66B69DAAC5DF7567439DA212  src\pci_scan.inl
+SHA256 47E7FA8A29DEF925A0AD3BE538B2B711516010793E50C6B57BDE14B132F1B35C  src\returned_name.inl
+SHA256 B39BC71F6A05348A3120867E08AFAE9F5E1A958CAE226234DC0CB5E769DF104B  tests\pci_request_test.cpp
+SHA256 A3D2EAB3A657C3E7475E95984E562867B5EF00518C69EAC70B9123B9FDACD67F  tests\pci_scan_mock.inl
+pci_request_test.cpp
+PASS MSVC x64 /W4 /WX /O2
+PASS PciControl Flags=0x40 rejected before topology, properties, IRP allocation and submission
+PASS 36 admission and argument checks, including transient topology changes
+PASS 24 request checks, 256/4096, sync/pending, removal, completion and reference balance
+PASS 20 DSN cases, absolute offsets, valid absence, truncation, cycles and bounds
+PASS 20 scan scenarios, bounded retries, object and allocation balance, coverage and flags
+PASS 5 link-width and 6 returned-name cases
+PASS all 111 cases (5136 assertions including fixture checks)
+PASS 10000 deterministic scan iterations, 103429 mock requests, 24111 balanced allocations

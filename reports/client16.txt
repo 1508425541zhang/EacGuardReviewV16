@@ -1,0 +1,11 @@
+V16 x64 client test, UTC 2026-12-19T15:43:21.7235992Z
+Local tests only. All commands receiving a device handle run under the test harness.
+PASS MSVC x64 /W4 /WX /O2 controller and offline harness
+PASS offline harness does not import DeviceIoControl, filter communication, or EnumWindows
+PASS 16 command names in original order. Four are marked unsupported.
+PASS simulated protect and release, scan --pid --deep, scan --all --deep, target modules and threads, status, DMA, filter, screen, ping, module list and HWID failure
+PASS read, PHYS, Kill, enforce each return ERROR_NOT_SUPPORTED without attempting a device open
+PASS classic, 129 simulated rows in three pages, ordered and equal to classic
+PASS --iocp, 129 simulated rows in three pages, ordered and equal to classic
+PASS --shared, 129 simulated rows in three pages, ordered and equal to classic
+SHA256 0FF866D717F56AA3DAE9D9BBAEF9B77129FC282222C3F337FA0E2C6BAEB0BEC5  out/eac_guard_client.exe

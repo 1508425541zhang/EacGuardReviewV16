@@ -1,0 +1,18 @@
+PASS original V14 233 recorded inputs and binaries byte-identical to pre-V16 hashes
+V14 - 1E2BEC322F0AE5FA03E6566D17C4F5012CA93EEC8D01BFF3FB16B9A42DB2D31F  src\EacGuard.cpp
+V14 - 034002C1AA3B08C4C376EACD11CBC463111ACCE5B3CEA6A4250CF8DD8848532E  out\x64\Release\EacGuard.signed.sys
+PASS scan_stages 39 names in V14 order
+PASS local_api 15 names in V14 order
+PASS cloud_api 74 names in V14 order
+PASS all 14 V14 IOCTL names and numbers present. Implemented count is 11, 3 return unsupported.
+PASS V15 pci_request.inl byte-identical
+PASS V15 pci_scan.inl byte-identical
+PASS V15 returned_name.inl byte-identical
+PASS V14 src paths present 5, modified 3: src\eac_guard_ioctl.h, src\EacGuard.cpp, src\eg_shared.h
+PASS V14 game paths present 6, modified 3: game\driver_status.hpp, game\game_session.cpp, game\range.cpp
+PASS V14 client paths present 5, modified 1: client\eac_guard_client.cpp
+PASS V14 sdk paths present 15, modified 3: sdk\README.md, sdk\local\eac_guard_local_sdk.cpp, sdk\local\eac_guard_local_sdk.h
+PASS V14 tools paths present 10, modified 2: tools\local_range_demo.mjs, tools\stage_game_build.ps1
+PASS V14 cloud paths present 57, modified 1: cloud\feature_catalog.json
+PASS V14 examples paths present 5, modified 0: 
+PASS V14 tests paths present 46, modified 5: tests\driver_status.cpp, tests\feature_catalog.mjs, tests\local_contract.cpp, tests\package_sdk.ps1, tests\verify_sdk.cmd

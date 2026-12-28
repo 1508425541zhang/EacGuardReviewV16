@@ -1,0 +1,19 @@
+V16 offline user-mode checks, UTC 2026-12-19T15:43:24.6445599Z
+Scope: x64 user SDK, in-memory fake driver/service responses, and synthetic range --self-test.
+Excluded: kernel driver loading, kernel callbacks, live PCI, cloud traffic and real game sessions.
+PASS build_sdk.cmd, static libraries, cloud agent link and game link (exit 0)
+PASS MSVC x64 compilation of offline fixtures (exit 0)
+PASS local_contract (exit 0)
+PASS SDK protection request and release, rejected six invalid replies
+PASS local fixed queries: response bytes, header, status, array counts, names and scan target
+PASS local SDK: 10 read APIs, empty/failed/partial pages, growth/shrink, allocation failures, allocations=127 frees=127
+PASS driver_status (exit 0)
+PASS V16 driver status: 57 offline cases, read-only service rights, handle cleanup, ABI and launcher bindings
+V16 headers and launcher handoff checks were used.
+PASS eac_guard_range.exe --self-test (exit 0)
+SHA256 72272EDDBFCE6272E33AF5D01AA70E4CF82805A3A21ABB9D9C2F6BE5F3D14913  out\eac_guard_local_sdk.lib
+SHA256 E5DE1003FA1D926C6A7774CE4C9A2127D6CF123B264600FA1D042516B51FBC2C  out\eac_guard_cloud_sdk.lib
+SHA256 2C626FA392B6BE2D4CE2EA1FE6BDC41E705087EF665FFA756F73E6E64A85A10B  out\eac_guard_session.lib
+SHA256 E9B7D210C1BA284F4FD3E9A02C970D13D578C1E30303E217CA256A46BEAAE463  out\eac_guard_cloud_agent.exe
+SHA256 D4B8F9B3553B7E09285A2AB3E106049BA08342373FE2EDE828E03825BEBEAF0F  out\eac_guard_range.exe
+PASS all offline user-mode checks

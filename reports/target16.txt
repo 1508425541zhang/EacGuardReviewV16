@@ -1,0 +1,15 @@
+V16 target routing and authorization, UTC 2026-12-19T15:39:38.9009745Z
+All OS services, IRPs, process objects, and scan probes are in-memory doubles. No live kernel, latency, or concurrency validation.
+SHA256 2E0F709BCAA167640AB26B1FC6B287C70B08235E040DFE27040CE0F278F6FFFA  src\EacGuard.cpp
+SHA256 7DBD6C572FA5D580ED9EA5693F17700D80EAE28E8554B17648A6F32A8AA5AD0C  src\target_guard.inl
+SHA256 A430CEE730C5016C5746CFD7FBBF3F8A4593399FEBD0289767ED900589449A4C  src\eac_guard_ioctl.h
+SHA256 7CB6FD0B30B32ED64AF7276387A45092B5EC19D41CBB01E9E0B691910277ECAD  tests\target16.cpp
+SHA256 80AD469A7DF516B399CB9E6DFFF2717588BFFE547A518D78A21A92655B546156  tests\Test-Target16.ps1
+Extracted-source SHA256 965D8A83ED5C5CE99830C48D82483B9A822CB02CC15D842604E1B2B0F41BF67B
+target16.cpp
+PASS MSVC x64 /std:c++17 /W4 /WX /O2
+PASS controller=1000 game=3000 scan=4000, process and thread masks, deep and global routing
+PASS missing PID, insufficient and filtered rights, short and failed queries, boot, TPM, exit synchronization
+PASS queued PID replacement, exit between probes, allocation failures, shutdown, APC and rundown gates
+PASS close retains bound game, unbound follow cleared, stale creator ignored, first child, self, clear and revoke
+PASS 899 assertions. Balanced simulation counts: allocations=26 handles=17 references=21 exit_locks=9

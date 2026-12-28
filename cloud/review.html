@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <title>人工复核 · EacGuard</title>
+  <link rel="stylesheet" href="/review.css">
+  <script src="/review.js" defer></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap mast-row">
+      <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>EacGuard</div>
+      <span class="product">人工复核</span>
+      <span class="spacer"></span>
+      <span id="identity" dir="auto"></span>
+      <button id="logout" class="ghost" type="button" hidden>退出</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="notice" role="status" aria-live="polite" hidden></div>
+    <section id="entry" aria-labelledby="entry-title">
+      <div class="intro">
+        <p class="kicker">EACGUARD &nbsp; / &nbsp; V13</p>
+        <h1 id="entry-title">人工复核工作台</h1>
+        <p>查看待审工单，核对会话信号，记录复核结论。</p>
+        <svg viewBox="0 0 408 110" aria-hidden="true" focusable="false">
+          <path class="axis" d="M0 20H408M0 55H408M0 90H408M51 0V110M102 0V110M153 0V110M204 0V110M255 0V110M306 0V110M357 0V110"/>
+          <path class="line muted-line" d="M0 76H56L81 50H109L138 77H163L190 50H211L237 76H266L294 49H319L346 76H408"/>
+          <path class="line" d="M0 55H38L51 40L65 68L80 55H128L153 24L176 82L198 55H241L255 40L269 68L283 55H332L357 24L380 82L402 55H408"/>
+          <circle cx="153" cy="24" r="5"/><circle cx="357" cy="24" r="5"/>
+        </svg>
+      </div>
+      <form id="signin" method="post" autocomplete="off">
+        <h2>工作人员登录</h2>
+        <label for="credential">访问令牌</label>
+        <input id="credential" type="password" required minlength="32" maxlength="256"
+          placeholder="输入工作人员令牌" autocomplete="off" spellcheck="false" autocapitalize="none">
+        <button class="primary" id="enter" type="submit">进入工作台</button>
+        <p class="note">令牌只在当前页面内存中使用。刷新页面或退出后需要重新登录。</p>
+      </form>
+    </section>
+
+    <section id="console" hidden>
+      <nav aria-label="工作台视图">
+        <button data-route="reviews" type="button">复核工单</button>
+        <button data-route="context" type="button">会话查询</button>
+        <button data-route="engine" type="button">引擎状态</button>
+        <button data-route="audit" type="button">审计摘要</button>
+        <span class="spacer"></span>
+        <button id="refresh" type="button">刷新</button>
+      </nav>
+      <section id="reviews" class="pane" hidden>
+        <div class="heading"><h1>复核工单</h1><p id="scope" class="note"></p></div>
+        <div class="workspace">
+          <section class="panel inbox" aria-label="工单列表">
+            <div class="filters">
+              <input id="search" type="search" placeholder="查找账号、工单号或原因" aria-label="筛选已加载工单" autocomplete="off">
+              <select id="filter" aria-label="工单状态">
+                <option value="open">待复核</option>
+                <option value="escalated">已转审</option>
+                <option value="dismissed">已排除</option>
+                <option value="all">全部</option>
+              </select>
+            </div>
+            <p id="count" class="note"></p>
+            <div id="cases"></div>
+          </section>
+          <article id="detail" class="panel detail" aria-label="工单详情"></article>
+        </div>
+      </section>
+      <section id="context" class="pane" hidden>
+        <div class="heading"><h1>会话查询</h1></div>
+        <form id="lookup" class="panel toolbar" method="post" autocomplete="off">
+          <label for="player">账号 ID</label>
+          <input id="player" required maxlength="128" placeholder="输入授权范围内的账号 ID" autocomplete="off" spellcheck="false">
+          <button type="submit" class="primary">查询</button>
+        </form>
+        <article id="snapshot" class="panel detail" aria-label="最近会话摘要" aria-live="polite"></article>
+      </section>
+      <section id="engine" class="pane" hidden>
+        <div class="heading"><h1>引擎状态</h1></div>
+        <article class="panel detail" id="engine-data"></article>
+      </section>
+      <section id="audit" class="pane" hidden>
+        <div class="heading">
+          <h1>审计摘要</h1>
+          <button type="button" id="older" hidden>查看更早的记录</button>
+        </div>
+        <article class="panel detail" id="audit-data"></article>
+      </section>
+    </section>
+    <noscript>请启用 JavaScript 以使用人工复核工作台。</noscript>
+  </main>
+  <dialog id="confirm" aria-labelledby="confirm-title">
+    <h2 id="confirm-title"></h2>
+    <p id="confirm-body"></p>
+    <p class="note">提交后会记录操作人和结论。此操作不会限制或封禁账号。</p>
+    <div class="buttons">
+      <button id="cancel" type="button" autofocus>取消</button>
+      <button id="submit" type="button" class="primary">确认提交</button>
+    </div>
+  </dialog>
+</body>
+</html>

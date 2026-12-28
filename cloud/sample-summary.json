@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "reported": true,
+  "ok": 10,
+  "empty": 0,
+  "failed": 0,
+  "skipped": 0,
+  "unknown": 0,
+  "sources": {
+    "scan": "ok",
+    "ping": "ok",
+    "hwid": "ok",
+    "status": "ok",
+    "processes": "ok",
+    "modules": "ok",
+    "target_modules": "ok",
+    "target_threads": "ok",
+    "capture": "ok",
+    "dma": "ok"
+  },
+  "lists": {
+    "scan": {
+      "count": 4,
+      "unique": 3,
+      "duplicates": 1,
+      "invalid": 0,
+      "at_limit": false,
+      "omitted": 0
+    },
+    "processes": {
+      "count": 3,
+      "unique": 2,
+      "duplicates": 1,
+      "invalid": 0,
+      "at_limit": false,
+      "omitted": 0
+    },
+    "modules": {
+      "count": 1,
+      "unique": 1,
+      "duplicates": 0,
+      "invalid": 0,
+      "at_limit": false,
+      "omitted": 0
+    },
+    "target_modules": {
+      "count": 1,
+      "unique": 1,
+      "duplicates": 0,
+      "invalid": 0,
+      "at_limit": false,
+      "omitted": 0
+    },
+    "target_threads": {
+      "count": 1,
+      "unique": 1,
+      "duplicates": 0,
+      "invalid": 0,
+      "at_limit": false,
+      "omitted": 0
+    },
+    "capture_running": {
+      "count": 1,
+      "unique": 1,
+      "duplicates": 0,
+      "invalid": 0,
+      "at_limit": false,
+      "omitted": 0
+    },
+    "capture_events": {
+      "count": 1,
+      "unique": 1,
+      "duplicates": 0,
+      "invalid": 0,
+      "at_limit": false,
+      "omitted": 0
+    },
+    "macs": {
+      "count": 1,
+      "unique": 1,
+      "duplicates": 0,
+      "invalid": 0,
+      "at_limit": false,
+      "omitted": 0
+    }
+  },
+  "duplicate_rows": 2,
+  "finding_types": {
+    "0": {
+      "count": 1,
+      "unique": 1,
+      "max_severity": 0
+    },
+    "38": {
+      "count": 3,
+      "unique": 2,
+      "max_severity": 3
+    }
+  },
+  "capabilities": [
+    "DMA_GUARD"
+  ],
+  "inconsistent": [
+    "capabilities"
+  ],
+  "diagnostics": {
+    "overwritten": "18446744073709551615",
+    "peak_deferred": 2,
+    "allocation_failures": 3,
+    "omitted_findings": 4,
+    "full_reports": 5
+  },
+  "metrics": {
+    "ping": {
+      "version": 65536,
+      "capabilities": 96
+    },
+    "status": {
+      "version": 65536,
+      "driver_state": 3,
+      "auth_flags": 1,
+      "pending_work": 0,
+      "open_count": 0,
+      "capabilities": 64,
+      "last_reason_code": 0,
+      "self_check_completed": 1,
+      "self_result_valid": 1,
+      "self_environment_skipped": 0,
+      "self_overall_result": 1,
+      "self_memory_state": 0,
+      "self_physical_state": 0,
+      "self_disk_state": 0,
+      "self_baseline_state": 0
+    },
+    "dma": {
+      "flags": 64,
+      "dma_protections_available": 1,
+      "dma_protections_in_use": 1,
+      "vbs_enabled": 1,
+      "hvci_enabled": 1,
+      "secure_boot_enabled": 1,
+      "tpm_present": 1,
+      "pcie_device_count": 10,
+      "suspicious_pcie_count": 1,
+      "dma_helper_count": 0,
+      "physical_memory_handle_count": 0,
+      "dma_risk_score": 25
+    },
+    "capture": {
+      "flags": 0,
+      "running_count": 1,
+      "event_count": 1,
+      "dropped_events": 0
+    },
+    "hwid": {
+      "mac_count": 1,
+      "secure_boot_enabled": 1,
+      "secure_boot_capable": 1,
+      "tpm_present": 1,
+      "tpm_version": 2,
+      "tpm_start_method": 0,
+      "tpm_flags": 0
+    },
+    "scan": {
+      "flags": 3,
+      "finding_count": 4
+    }
+  },
+  "flags": {
+    "status": [
+      "REVOKED"
+    ],
+    "dma": [
+      "PCIE_ANOMALY"
+    ],
+    "capture": [],
+    "scan": [
+      "DEEP",
+      "SCAN_ALL"
+    ]
+  },
+  "scan_context": {
+    "completion_seen": false,
+    "scanned_processes": null,
+    "scanned_modules": null,
+    "conditions": {
+      "scan_body": null,
+      "process_snapshot": null,
+      "module_snapshot": null,
+      "selected_target": null,
+      "process_module_scan": null
+    },
+    "dma_age_ms": null
+  },
+  "dropped_capture_events": 0,
+  "restored_rows": 2
+}

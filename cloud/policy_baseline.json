@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "rollout_percentage": 0,
+  "weak_signal_cap": 30,
+  "corroboration_bonus": 5,
+  "thresholds": {
+    "review": 30,
+    "restrict": 55,
+    "ban": 95
+  },
+  "weights": {
+    "firmware_integrity": 60,
+    "physical_memory": 50,
+    "dma_helper": 55,
+    "kernel_integrity": 45,
+    "self_integrity": 45,
+    "process_memory": 40,
+    "kernel_execution": 35,
+    "module_provenance": 25,
+    "pcie_hardware": 25,
+    "platform_posture": 10,
+    "capture_tool": 10,
+    "debugger": 10,
+    "environment": 5,
+    "process_anomaly": 15,
+    "other": 10
+  },
+  "feature_flags": {
+    "cloud_heuristics": true,
+    "auto_ban": false
+  }
+}

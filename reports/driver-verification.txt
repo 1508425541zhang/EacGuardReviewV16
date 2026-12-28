@@ -1,0 +1,6 @@
+PASS x64 Native PE, integrity, ASLR, NX, CFG. PdbSignature        {29B93D4F-FB1E-407F-BDCF-76814DD71576}
+PASS direct imports 168 and local OS runtime symbol checks
+PASS 14 wire names, 11 implemented, 3 explicitly rejected. Matches catalog.
+SHA256 F8130D7AEC1576817881472B88A7487EABBD0D04919B4BFE15C810D51C67361D  EacGuard.sys
+Windows signature status NotSigned
+Scope is static. Kernel loading, Windows runtime behavior and stress on physical devices were not tested.

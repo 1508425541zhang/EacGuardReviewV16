@@ -1,0 +1,17 @@
+.vs/
+.verify/
+obj/
+out/
+package/
+*.zip
+*.pdb
+*.sys
+*.exe
+*.dll
+*.dmp
+*.key
+*.pfx
+*.pem
+.env*
+node_modules/
+__pycache__/

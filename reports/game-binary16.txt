@@ -1,0 +1,9 @@
+SHA256 D4B8F9B3553B7E09285A2AB3E106049BA08342373FE2EDE828E03825BEBEAF0F  eac_guard_range.exe
+SHA256 C9BA6769FAAD7731DE4D8C0659868B085741B96B371A0931D5D3649489E93B8D  game-integrity.sha256
+PASS build manifest exit=0  verified files=1 modules=1 sections=1 清单文件和已加载游戏代码节一致（清单未固定）
+PASS pinned release exit=0  verified files=1 modules=1 sections=1 清单文件和已加载游戏代码节一致（清单已固定并匹配）
+PASS invalid pin exit=2  incomplete files=0 modules=0 sections=0 清单固定值格式错误（清单固定值未通过校验）
+PASS another manifest exit=3  mismatch files=0 modules=0 sections=0 清单 SHA-256 不符（清单固定值未通过校验）
+PASS missing manifest exit=2  incomplete files=0 modules=0 sections=0 清单缺失或长度无效（清单未固定）
+PASS wrong file hash exit=3  mismatch files=1 modules=1 sections=1 文件 SHA-256 不符 eac_guard_range.exe（清单未固定）
+PASS regenerated trusted manifest exit=0  verified files=1 modules=1 sections=1 清单文件和已加载游戏代码节一致（清单已固定并匹配）

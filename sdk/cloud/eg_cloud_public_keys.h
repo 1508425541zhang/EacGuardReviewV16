@@ -1,0 +1,13 @@
+#pragma once
+// Generated development public keys for EacGuard cloud SDK.
+// Only public keys are embedded in the local/cloud SDK. Private keys live under cloud/keys/.
+#define EG_CLOUD_UPLOAD_KEY_ID 1u
+#define EG_CLOUD_POLICY_KEY_ID 2u
+static const char *EG_CLOUD_UPLOAD_MODULUS_B64 =
+    "5WfsX4l/2fwfTKCesuwKQwVDwhGgJrI+qLr6m/H3jgEs/zOJVrBgC0uDP+kK2+uYSozjUag/jyl64WuHmfOZVQWObrcD6BlSWviCzVzVIrEoDje+WWkVwcgo5VBECMjbQAVzY77KQMBPbmsrjmPr0v55kDK0IReOkea2qxzRNzYLFpsRhmE7Cub0m4/Oj9WHdPip8KTxm1WLWWSViTt4Fl7ibs2BMG+DZRf8TQxyjZhovph8YkmyUxWLtyQtdPAUfOqbKJj0nNut4OYNpX6hsYda9ii6b8/ERusJMx9fhT1p/z0PKx3mEgvXGsXH7V5nlvU1+pK14WKLezEbDWtQvkHb+ybyjQ7tt1lLtEYnLweqq1jKzho20LSs3LUzpmzvg9FwqpnFsPp31lAr9a5DQI460h+Qi5jyh6LcxgyvaynDdjzuLRxCsaq8qSEOhzZOiPcQe+R/pkh/zlvvGBmaewFdGwaurBPu3PkjcSVs8y13K7QM7IDMrHo5c05R++MH";
+static const char *EG_CLOUD_UPLOAD_EXPONENT_B64 =
+    "AQAB";
+static const char *EG_CLOUD_POLICY_MODULUS_B64 =
+    "t3CiFSZYfLoYk/Wd2c6mQoI28Fn+yfZA2nk6pz5pXwuDNijv3G1OXZXBS/mk8MMO784FS15uDAebu+TbqNo0lM9MhiXEYdT+OVkB7czJ6+36xBXrlbIGGR1DXTyt1ItAQTQn7wO74PuDWEZlEifK9MpH2Nq7ZEWcBF6EmBL9DEgzCycYDCi8uYyxX+6FRbkJbl+EF3u6Fz7ul9Fp7C7lGz3IHydd6lalKFnWpOyGJIbXKt2WutSmQFOMe/IPATqVKb8dfzc3TRrV6XYH6Fu3TvzK2VB8aicLPKE68yMcEimA2PLlmz7DP5d8fsinsLplf+IMkoWtqZPLOqEwql+bG8TNy48FXoy3o1ojjQnyP7dI5cJrDaiwZVWhO+zjI3Lm+pQNgium9jqtXVba+DLkrVrklKgpLP+KT/wsQBG3zjaXB4yUfTw7YHADCen39hkeAFGSLQ1AvOBoFa5Zir61TdyJMr3dYxPe3xr3zVqobvGAkM5ohUd9mManEAGN0CzJ";
+static const char *EG_CLOUD_POLICY_EXPONENT_B64 =
+    "AQAB";

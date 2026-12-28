@@ -1,0 +1,16 @@
+V16 launcher to game handoff, UTC 2026-12-19T15:43:37.6762497Z
+Real Device and driver_status.hpp with simulated SDK responses. No live service, device or game.
+SHA256 835E54CFB803635460B273F8283CCCA0431552F3C6143EFE2485C560054358E3  game\game_session.cpp
+SHA256 99B16B78E4C620DCB93FCBAC830948CF1A47E48A65F3767C0BB41FE4A325758E  game\driver_status.hpp
+SHA256 A430CEE730C5016C5746CFD7FBBF3F8A4593399FEBD0289767ED900589449A4C  src\eac_guard_ioctl.h
+SHA256 8FBB69CEFD875F6C22622A222892902C1CCF922C48C45D5F24914F850A01BC76  sdk\local\eac_guard_local_sdk.h
+SHA256 4783B39AFE2E4499110968414284B06B5A685E2A499CE9B8CDA07DED80FEE760  tests\handoff16.cpp
+SHA256 1FCDADA375CF7F91D91B5E678F1EBDCDAA2DDCE54A2E5EC4AF17936212678E62  tests\Test-Handoff16.ps1
+Extracted Device SHA256 A355CFF249F41BAD0C9F0E68920E2D2FF168D043288B72268EB7AFB14EA7C7F4
+handoff16.cpp
+PASS MSVC x64 /std:c++17 /W4 /WX /O2
+PASS launcher still open denied, fresh game open after launcher close, direct and auto-follow binding preserved
+PASS owned binding acquired and cleared exactly once, destructor cleanup, rejected claim never cleared
+PASS other PID, old driver, multiple opens, inactive, bad ABI, failed query, revocation, inconsistent state, missing secure boot rejected
+PASS recheck detects target and controller loss, revoked or unavailable status prevents cleanup of unverified targets
+PASS 22 fixture setups, 230 assertions, simulated opens=22 closes=22

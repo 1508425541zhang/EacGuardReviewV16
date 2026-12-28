@@ -1,0 +1,55 @@
+V16 in-process game integrity tests UTC 2026-12-19T15:38:53.1222083Z
+Scope: local x64 fixtures and SHA-256 test data. No driver, service or network operations.
+SHA256 F7C249F04AA3F10D043F7A94253A84F1E939E91745FA4D870E2B4166276560E2  game\integrity16.cpp
+SHA256 5CA172FC52338636F2CA41F25D2E8C3B638387C88EF43F6C6062DF4D99635225  game\integrity16.hpp
+SHA256 22B976880FF1DD7C620AB12F12DC4C5D6079FB2ABFA425EF29DA291D8ACFE387  tests\integrity16_host.cpp
+SHA256 9F101F7F5160A67B4DCC1D77A3B67919C9C19509FF8F6470A6020843F4973B89  tests\integrity16_dll.cpp
+SHA256 ADD0D0C4111967DC5D35DCB57341291BABEF42E1682EB8B6087A16761B2B6C69  tests\integrity16_sections.cpp
+SHA256 C641712AECFCFDB126CFA78BEE8491AEA698F5CC14231BD5437DE82C11183280  tests\Test-Integrity16.ps1
+integrity16_dll.cpp
+  正在创建库 plugins\fixture.lib 和对象 plugins\fixture.exp
+integrity16_dll.cpp
+  正在创建库 alternate.lib 和对象 alternate.exp
+integrity16_host.cpp
+integrity16.cpp
+正在生成代码...
+integrity16_sections.cpp
+PASS direct SHA-256, four single-byte edits, truncated read, real DIR64 relocation, different base, split fixup, mutable section
+PASS manifest missing -> incomplete 0 0 0 清单缺失或长度无效（清单未固定）
+PASS EXE + loaded DLL -> verified 2 2 3 清单文件和已加载游戏代码节一致（清单未固定）
+PASS EXE + unloaded DLL -> verified 2 1 1 清单文件和已加载游戏代码节一致（清单未固定）
+PASS BOM, CRLF and case folding -> verified 2 2 3 清单文件和已加载游戏代码节一致（清单未固定）
+PASS unlisted loaded DLL -> incomplete 1 1 1 游戏目录已加载未登记模块 plugins\fixture.dll（清单未固定）
+PASS EXE only -> verified 1 1 1 清单文件和已加载游戏代码节一致（清单未固定）
+PASS bad EXE hash -> mismatch 2 2 3 文件 SHA-256 不符 host.exe（清单未固定）
+PASS bad DLL hash -> mismatch 2 2 3 文件 SHA-256 不符 plugins\fixture.dll（清单未固定）
+PASS listed DLL missing -> incomplete 2 2 3 清单文件不可用或超出预算 plugins\absent.dll（清单未固定）
+PASS mismatch wins over incomplete -> mismatch 1 1 1 文件 SHA-256 不符 host.exe（清单未固定）
+PASS UTF-8 nested DLL -> verified 3 2 3 清单文件和已加载游戏代码节一致（清单未固定）
+PASS modified bytes on disk -> mismatch 3 2 3 文件 SHA-256 不符 plugins\样本.dll（清单未固定）
+PASS EXE omitted -> incomplete 0 0 0 清单无效或未列出主程序（清单未固定）
+PASS duplicate/conflicting DLL entry -> incomplete 0 0 0 清单无效或未列出主程序（清单未固定）
+PASS invalid path ..\file.dll -> incomplete 0 0 0 清单无效或未列出主程序（清单未固定）
+PASS invalid path plugins/../file.dll -> incomplete 0 0 0 清单无效或未列出主程序（清单未固定）
+PASS invalid path C:\x.dll -> incomplete 0 0 0 清单无效或未列出主程序（清单未固定）
+PASS invalid path \\host\folder\x.dll -> incomplete 0 0 0 清单无效或未列出主程序（清单未固定）
+PASS invalid path file.dll:extra.dll -> incomplete 0 0 0 清单无效或未列出主程序（清单未固定）
+PASS invalid path plugins//x.dll -> incomplete 0 0 0 清单无效或未列出主程序（清单未固定）
+PASS invalid path AUX.dll -> incomplete 0 0 0 清单无效或未列出主程序（清单未固定）
+PASS invalid path trailing.\x.dll -> incomplete 0 0 0 清单无效或未列出主程序（清单未固定）
+PASS invalid path a.exe -> incomplete 0 0 0 清单无效或未列出主程序（清单未固定）
+PASS invalid path thing.txt -> incomplete 0 0 0 清单无效或未列出主程序（清单未固定）
+PASS nonhex digest -> incomplete 0 0 0 清单无效或未列出主程序（清单未固定）
+PASS malformed UTF-8 -> incomplete 0 0 0 清单无效或未列出主程序（清单未固定）
+PASS trusted pin including BOM and CRLF -> verified 2 2 3 清单文件和已加载游戏代码节一致（清单已固定并匹配）
+PASS pin remains fixed after environment changes -> verified 2 2 3 清单文件和已加载游戏代码节一致（清单已固定并匹配）
+PASS same entries with different raw bytes -> mismatch 0 0 0 清单 SHA-256 不符（清单固定值未通过校验）
+PASS invalid pin syntax -> incomplete 0 0 0 清单固定值格式错误（清单固定值未通过校验）
+PASS invalid pin syntax -> incomplete 0 0 0 清单固定值格式错误（清单固定值未通过校验）
+PASS invalid pin syntax -> incomplete 0 0 0 清单固定值格式错误（清单固定值未通过校验）
+PASS invalid pin syntax -> incomplete 0 0 0 清单固定值格式错误（清单固定值未通过校验）
+PASS invalid pin syntax -> incomplete 0 0 0 清单固定值格式错误（清单固定值未通过校验）
+PASS recompiled DLL with fixed manifest -> mismatch 2 2 3 文件 SHA-256 不符 plugins\fixture.dll（清单已固定并匹配）
+PASS recompiled DLL and manifest replaced together -> mismatch 0 0 0 清单 SHA-256 不符（清单固定值未通过校验）
+PASS same replaced pair without pin reports local consistency only -> verified 2 2 3 清单文件和已加载游戏代码节一致（清单未固定）
+PASS 37 host cases and section tests

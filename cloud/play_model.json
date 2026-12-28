@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "kind": "synthetic_game_patterns",
+  "window_count": 6,
+  "features": [
+    "regularity",
+    "structure",
+    "activity",
+    "persistence"
+  ],
+  "training": {
+    "seed": 137011,
+    "steps": 320,
+    "rate": 0.7,
+    "l2": 0.003,
+    "minimum_margin": 0.4,
+    "negative_padding": 0.02,
+    "cases": 480
+  },
+  "heads": {
+    "regular_clicks": {
+      "bias": -5.23224507,
+      "weights": [
+        1.34017958,
+        1.37924881,
+        1.16320736,
+        3.67776206
+      ],
+      "threshold": 1.47931667
+    },
+    "repeated_actions": {
+      "bias": -4.67289246,
+      "weights": [
+        1.87414236,
+        1.24091888,
+        0.52174722,
+        3.58032104
+      ],
+      "threshold": 1.36138212
+    },
+    "repeated_motion": {
+      "bias": -4.57315301,
+      "weights": [
+        2.17753099,
+        0.8957603,
+        0.2540505,
+        3.78461402
+      ],
+      "threshold": 1.37347684
+    },
+    "primary_motion_lock": {
+      "bias": -4.58348996,
+      "weights": [
+        1.34482679,
+        2.39174289,
+        0.64888754,
+        2.81724655
+      ],
+      "threshold": 1.43876318
+    }
+  },
+  "holdout": {
+    "positive": {
+      "regular_clicks": {
+        "cases": 20,
+        "matched": 20
+      },
+      "repeated_actions": {
+        "cases": 20,
+        "matched": 20
+      },
+      "repeated_motion": {
+        "cases": 20,
+        "matched": 20
+      },
+      "primary_motion_lock": {
+        "cases": 20,
+        "matched": 20
+      }
+    },
+    "controls": {
+      "cases": 160,
+      "flagged": 1,
+      "flagged_scenarios": {
+        "jitter/regular_clicks": 1
+      }
+    },
+    "gate_only_controls_flagged": 2
+  },
+  "indistinguishable_control": {
+    "cases": 1,
+    "flagged": 1
+  }
+}
